@@ -1822,5 +1822,21 @@
     "esfTotalTs": 4464,
     "ysfAverageArea": 103.79,
     "esfAverageArea": 96.51
+  },
+  "2026-11": {
+    "ysfDealArea": 177734.78,
+    "ysfTotalTs": 1666,
+    "esfDealArea": 412235.31,
+    "esfTotalTs": 4234,
+    "ysfAverageArea": 106.68,
+    "esfAverageArea": 97.36
+  },
+  "2026-12": {
+    "ysfDealArea": 221945.94,
+    "ysfTotalTs": 1976,
+    "esfDealArea": 468985.24,
+    "esfTotalTs": 4769,
+    "ysfAverageArea": 112.32,
+    "esfAverageArea": 98.34
   }
 }

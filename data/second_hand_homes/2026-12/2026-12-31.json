@@ -1,0 +1,103 @@
+{
+  "status": 1,
+  "msg": "成功",
+  "data": {
+    "result": null,
+    "xmlDateMonth": "2026年12月",
+    "xmlDateDay": "2026年12月31日",
+    "dataMj": [
+      {
+        "name": "南山",
+        "value": 3414.64
+      },
+      {
+        "name": "福田",
+        "value": 5277.64
+      },
+      {
+        "name": "龙岗",
+        "value": 3746.7
+      },
+      {
+        "name": "宝安",
+        "value": 2382.24
+      },
+      {
+        "name": "罗湖",
+        "value": 1730.32
+      },
+      {
+        "name": "盐田",
+        "value": 507.51
+      },
+      {
+        "name": "龙华",
+        "value": 1885.97
+      },
+      {
+        "name": "坪山",
+        "value": 485.15
+      },
+      {
+        "name": "光明",
+        "value": 290.5
+      },
+      {
+        "name": "大鹏",
+        "value": 0
+      },
+      {
+        "name": "深汕",
+        "value": 0
+      }
+    ],
+    "dataTs": [
+      {
+        "name": "南山",
+        "value": 33
+      },
+      {
+        "name": "福田",
+        "value": 50
+      },
+      {
+        "name": "龙岗",
+        "value": 43
+      },
+      {
+        "name": "宝安",
+        "value": 24
+      },
+      {
+        "name": "罗湖",
+        "value": 23
+      },
+      {
+        "name": "盐田",
+        "value": 5
+      },
+      {
+        "name": "龙华",
+        "value": 21
+      },
+      {
+        "name": "坪山",
+        "value": 5
+      },
+      {
+        "name": "光明",
+        "value": 3
+      },
+      {
+        "name": "大鹏",
+        "value": 0
+      },
+      {
+        "name": "深汕",
+        "value": 0
+      }
+    ],
+    "dataTotalMj": 19720.67,
+    "dataTotalTs": 207
+  }
+}
